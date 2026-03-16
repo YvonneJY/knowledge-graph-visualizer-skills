@@ -27,18 +27,10 @@
 ### 1. 安装 Skill
 
 ```bash
-# 方式一：使用 Claude Code 命令安装
-claude skill install https://github.com/YOUR_USERNAME/knowledge-graph-visualizer
+# 方式：使用 Claude Code 命令安装
+npx skills add https://github.com/YvonneJY/knowledge-graph-visualizer --skill "Knowledge Graph Visualizer"
 
-# 方式二：手动安装
-# 1. 克隆仓库到本地
-git clone https://github.com/YOUR_USERNAME/knowledge-graph-visualizer.git
 
-# 2. 复制到 Claude Code skills 目录
-# Windows:
-cp -r knowledge-graph-visualizer "$HOME/.claude/skills/"
-# macOS/Linux:
-cp -r knowledge-graph-visualizer ~/.claude/skills/
 ```
 
 ### 2. 使用 Skill
@@ -68,10 +60,6 @@ cp -r knowledge-graph-visualizer ~/.claude/skills/
 
 - **节点**: 马化腾、腾讯、微信、QQ、马云、阿里巴巴、淘宝、天猫、刘强东、京东
 - **关系**: 创立、开发、旗下
-
-## 界面预览
-
-![Knowledge Graph](preview.png)
 
 ## 技术栈
 
